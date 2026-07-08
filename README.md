@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Your Name 👋</h1>
+<h1 align="center">Hi, I'm Your H Sujey👋</h1>
 
 <h3 align="center">Aspiring Software Developer | CS Student | AI/ML & Full-Stack Enthusiast</h3>
 
