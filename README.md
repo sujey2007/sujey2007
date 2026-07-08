@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Your H Sujey👋</h1>
+<h1 align="center">Hi, I'm H Sujey 👋</h1>
 
 <h3 align="center">Aspiring Software Developer | CS Student | AI/ML & Full-Stack Enthusiast</h3>
 
@@ -19,8 +19,8 @@ I enjoy solving real-world problems using technology and constantly push myself 
 
 ### 🌐 Connect With Me
 
-[![LinkedIn]([https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-linkedin](https://www.linkedin.com/in/sujey-hariprasad/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3B2CLAeP8lTpWgmVQsd3FhJw%3D%3D))
-[![Instagram]([https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/your-instagram](https://www.instagram.com/its_sujey07/?__pwa=1#))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sujey-hariprasad/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/its_sujey07/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sujeyhariprasad4@gmail.com)
 
 ---
@@ -56,9 +56,23 @@ I enjoy solving real-world problems using technology and constantly push myself 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sujey2007&show_icons=true&count_private=true&theme=radical&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujey2007&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=radical" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sujey2007&theme=radical&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-trophies.vercel.app/?username=sujey2007&theme=radical&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sujey2007&theme=radical" alt="Repos per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sujey2007&theme=radical" alt="Most commit language" />
+</p>
+
+<p align="center">
+  <img src="https://profile-counter.glitch.me/sujey2007/count.svg" alt="Profile Views" />
 </p>
