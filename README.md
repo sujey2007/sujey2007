@@ -53,7 +53,13 @@ I enjoy solving real-world problems using technology and constantly push myself 
 
 ---
 
-### 📊 GitHub Stats
+### ✨ Dev Quote
+
+> *"I'm not here to follow the code — I'm here to rewrite it. Every line I write today is a step toward the day I come back to rule this game."*
+>
+> — H Sujey
+
+---
 
 <p align="center">
   <img src="https://github-readme-streak-stats-eight.vercel.app/?user=sujey2007&theme=radical&hide_border=true" alt="GitHub Streak" />
