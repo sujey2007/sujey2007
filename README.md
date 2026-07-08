@@ -61,18 +61,18 @@ I enjoy solving real-world problems using technology and constantly push myself 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sujey2007&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=sujey2007&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-trophies.vercel.app/?username=sujey2007&theme=radical&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=sujey2007&theme=radical&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sujey2007&theme=radical" alt="Repos per language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sujey2007&theme=radical" alt="Most commit language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sujey2007&theme=github_dark" alt="Repos per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sujey2007&theme=github_dark" alt="Most commit language" />
 </p>
 
 <p align="center">
-  <img src="https://profile-counter.glitch.me/sujey2007/count.svg" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=sujey2007&label=Profile+Views&color=blueviolet&style=flat" alt="Profile Views" />
 </p>
