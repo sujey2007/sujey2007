@@ -25,6 +25,7 @@
 [![Projects](https://img.shields.io/badge/Projects-1E293B?style=flat-square&logoColor=white)](#-featured-projects)
 [![Arsenal](https://img.shields.io/badge/Arsenal-1E293B?style=flat-square&logoColor=white)](#-technical-arsenal)
 [![Analytics](https://img.shields.io/badge/Analytics-1E293B?style=flat-square&logoColor=white)](#-github-analytics)
+[![Snake](https://img.shields.io/badge/Snake-1E293B?style=flat-square&logoColor=white)](#-contribution-activity)
 [![Connect](https://img.shields.io/badge/Connect-1E293B?style=flat-square&logoColor=white)](#-connect--collaborate)
 
 <br/>
