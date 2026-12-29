@@ -5,7 +5,7 @@
 
 <!-- Animated Typing Tagline -->
 <a href="https://sujeydev.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Full-Stack+%26+Blockchain+Engineer;Creative+Developer+%C2%B7+Hackathon+Winner;GDG+Organizer+%C2%B7+Founder+of+HackHive" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Full-Stack+%26+Blockchain+Engineer;Creative+Developer+%C2%B7+Hackathon+Winner;GDG+Organizer+%C2%B7+Founder+of+HackHive;Social+Winter+of+Code+(SWoC)+Contributor" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -45,6 +45,7 @@ const sujey = {
   education: "B.E. Computer Science & Engineering @ Chennai Institute of Technology",
   location: "Chennai, Tamil Nadu, India",
   leadership: ["GDG Organizer", "Founder @ HackHive"],
+  openSource: "Contributor @ Social Winter of Code (SWoC)",
   focus: ["Full-Stack Systems", "Web3 & Smart Contracts", "Applied AI", "Creative UI"],
   status: "Open to hackathons, collaborations & high-impact engineering roles",
 };
@@ -61,15 +62,20 @@ const sujey = {
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>🌐 GDG Organizer</h3>
       <p><strong>Google Developer Groups on Campus · CIT</strong></p>
       <p>Organizing technical workshops, developer talks, and hands-on build sessions to help students ship real-world software across web, mobile, cloud, and AI.</p>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h3>🚀 Founder & Hackathon Winner</h3>
       <p><strong>HackHive Community</strong></p>
       <p>Founded HackHive to cultivate a high-velocity builder culture—mentoring teams, hosting sprints, and shipping award-winning prototypes under tight deadlines.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>❄️ Open-Source Contributor</h3>
+      <p><strong>Social Winter of Code (SWoC)</strong></p>
+      <p>Actively contributing features, fixes, and documentation to open-source repositories during Social Winter of Code.</p>
     </td>
   </tr>
 </table>
