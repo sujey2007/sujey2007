@@ -1,62 +1,252 @@
 <div align="center">
 
-# Sujey Hariprasad
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:6366f1&height=210&section=header&text=Sujey%20Hariprasad&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Creative%20Developer%20%7C%20Full-Stack%20%26%20Blockchain%20Engineer&descAlignY=60&descSize=18" width="100%" alt="Sujey Hariprasad Banner" />
 
-**Creative Developer · Full-Stack & Blockchain Engineer · GDG Organizer**
+<!-- Animated Typing Tagline -->
+<a href="https://sujeydev.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Full-Stack+%26+Blockchain+Engineer;Creative+Developer+%C2%B7+Hackathon+Winner;GDG+Organizer+%C2%B7+Founder+of+HackHive" alt="Typing SVG" />
+</a>
 
-Chennai, Tamil Nadu, India
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-sujeydev.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://sujeydev.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sujey_Hariprasad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sujey-hariprasad/)
-[![Instagram](https://img.shields.io/badge/Instagram-@iam.sujey07-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/iam.sujey07/)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sujeyhariprasad4@gmail.com)
+<!-- Social Links -->
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://sujeydev.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sujey-hariprasad/)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/iam.sujey07/)
+[![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sujeyhariprasad4@gmail.com)
+
+<br/>
+
+<!-- Quick Navigation -->
+[![About](https://img.shields.io/badge/About-1E293B?style=flat-square&logoColor=white)](#-about-me)
+[![Leadership](https://img.shields.io/badge/Leadership-1E293B?style=flat-square&logoColor=white)](#-leadership--milestones)
+[![Expertise](https://img.shields.io/badge/Expertise-1E293B?style=flat-square&logoColor=white)](#-core-expertise)
+[![Projects](https://img.shields.io/badge/Projects-1E293B?style=flat-square&logoColor=white)](#-featured-projects)
+[![Arsenal](https://img.shields.io/badge/Arsenal-1E293B?style=flat-square&logoColor=white)](#-technical-arsenal)
+[![Analytics](https://img.shields.io/badge/Analytics-1E293B?style=flat-square&logoColor=white)](#-github-analytics)
+[![Connect](https://img.shields.io/badge/Connect-1E293B?style=flat-square&logoColor=white)](#-connect--collaborate)
+
+<br/>
+
+<!-- Profile Views -->
+![Profile Views](https://komarev.com/ghpvc/?username=sujey2007&label=Profile%20Views&color=0ea5e9&style=flat-square)
 
 </div>
 
 ---
 
-### About Me
+## 👤 About Me
 
-I am a Computer Science & Engineering undergraduate at **Chennai Institute of Technology**, focused on building polished full-stack applications, mobile experiences, and decentralized web products. Alongside engineering, I actively lead developer communities and ship products in rapid hackathon environments.
+```ts
+const sujey = {
+  name: "Sujey Hariprasad",
+  role: "Creative Developer · Full-Stack & Blockchain Engineer",
+  education: "B.E. Computer Science & Engineering @ Chennai Institute of Technology",
+  location: "Chennai, Tamil Nadu, India",
+  leadership: ["GDG Organizer", "Founder @ HackHive"],
+  focus: ["Full-Stack Systems", "Web3 & Smart Contracts", "Applied AI", "Creative UI"],
+  status: "Open to hackathons, collaborations & high-impact engineering roles",
+};
+```
 
-- **Community & Leadership:** Organizer at **Google Developer Groups (GDG)** and Founder of **HackHive**
-- **Focus Areas:** Full-Stack Web & Mobile Development, Creative UI Engineering, and Blockchain / Web3
-- **Achievements:** Multi-time Hackathon Winner
-- **Availability:** Open to hackathons, open-source collaborations, and engineering opportunities
-
----
-
-### Featured Projects
-
-| Project | Description | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **[Sakshi](https://github.com/sujey2007/Sakshi)** | Digital forensics and evidence chain-of-custody platform combining tamper-evident Ethereum Sepolia blockchain sealing, immutable audit trails, automated BSA Section 63 / 65B certificates, and Gemini-powered AI legal & seizure-memo assistance. | `React Native` · `Expo` · `Solidity` · `Ethereum` · `Gemini AI` · `Node.js` | [Repository](https://github.com/sujey2007/Sakshi) |
-| **[Rakshak](https://github.com/sujey2007/Rakshak)** | Golden-hour emergency response platform pairing a bystander mobile app (automatic crash detection, offline WHO-cited first aid, MediaPipe CPR coach) with a 108 control-room dashboard for trauma-aware hospital routing and MIST handovers. | `TypeScript` · `Next.js` · `React Native` · `ONNX` · `MediaPipe` | [Repository](https://github.com/sujey2007/Rakshak) · [3D Architecture](https://sujey2007.github.io/Rakshak/architecture-3d.html) |
-
----
-
-### Tech Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Frontend & Mobile** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) |
-| **Backend & Web3** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white) ![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=flat-square&logo=ipfs&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
-| **Tools & Design** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
+- **Engineering Philosophy:** Crafting high-craft digital products where clean architecture meets intuitive, memorable user experiences.
+- **Full-Stack & Mobile Systems:** Shipping end-to-end web and mobile applications with React, Next.js, React Native, TypeScript, and Node.js.
+- **Blockchain & Verifiable Trust:** Building tamper-evident decentralized workflows using Solidity, Ethereum, and IPFS.
+- **Community & Execution:** Leading developer initiatives as a **GDG Organizer**, scaling **HackHive**, and winning hackathons by turning ideas into working systems fast.
 
 ---
 
-### GitHub Overview
+## 🏆 Leadership & Milestones
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 GDG Organizer</h3>
+      <p><strong>Google Developer Groups on Campus · CIT</strong></p>
+      <p>Organizing technical workshops, developer talks, and hands-on build sessions to help students ship real-world software across web, mobile, cloud, and AI.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚀 Founder & Hackathon Winner</h3>
+      <p><strong>HackHive Community</strong></p>
+      <p>Founded HackHive to cultivate a high-velocity builder culture—mentoring teams, hosting sprints, and shipping award-winning prototypes under tight deadlines.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## ⚡ Core Expertise
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h3>🎨 Full-Stack & Creative UI</h3>
+      <p>React · Next.js · React Native · TypeScript · Android · Responsive Design · Figma-to-Code Engineering</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>⛓️ Blockchain & Web3</h3>
+      <p>Solidity · Ethereum / EVM · Hardhat · IPFS · Tamper-Evident Audit Trails & Decentralized Storage</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>🤖 Applied AI & Backend</h3>
+      <p>Node.js · Python · Firebase · Google Gemini AI · On-Device ONNX Inference · MediaPipe Vision</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🎯 Current Focus & Tech Radar
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🔨 Building</h4>
+      <ul>
+        <li>Civic & safety-critical apps (<strong>Sakshi</strong>, <strong>Rakshak</strong>)</li>
+        <li>Interactive, high-craft web portfolios & tools</li>
+        <li>End-to-end hackathon products</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🔭 Exploring</h4>
+      <ul>
+        <li>Smart contract security & gas optimization</li>
+        <li>Edge / on-device AI with ONNX & MediaPipe</li>
+        <li>Decentralized evidence & identity systems</li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🤝 Leading</h4>
+      <ul>
+        <li>GDG technical sessions & mentorship</li>
+        <li>HackHive builder cohorts & sprints</li>
+        <li>Open-source & campus collaborations</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚖️ <a href="https://github.com/sujey2007/Sakshi">Sakshi</a></h3>
+      <p><em>Digital Forensics & Evidence Chain-of-Custody Platform</em></p>
+      <p>Mobile-first evidence management system for law enforcement combining <strong>Ethereum Sepolia</strong> tamper-evident hashing, digital chain-of-custody tracking, auto-drafted <strong>BSA Sec. 63 / 65B</strong> certificates, and <strong>Gemini AI</strong> legal & seizure-memo assistance.</p>
+      <p>
+        <code>React Native</code> <code>Expo</code> <code>Solidity</code> <code>Ethereum</code> <code>Gemini AI</code> <code>Node.js</code>
+      </p>
+      <p>
+        <a href="https://github.com/sujey2007/Sakshi">
+          <img src="https://img.shields.io/badge/View_Repository-0F172A?style=flat-square&logo=github&logoColor=white" alt="Sakshi Repo" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚑 <a href="https://github.com/sujey2007/Rakshak">Rakshak</a></h3>
+      <p><em>Golden-Hour Emergency Care & Trauma Routing Platform</em></p>
+      <p>End-to-end road-crash emergency system pairing a bystander app (<strong>4g crash detection</strong>, offline WHO-cited first aid, <strong>MediaPipe CPR coach</strong>) with a 108 control-room dashboard for trauma-aware hospital routing and MIST handovers.</p>
+      <p>
+        <code>TypeScript</code> <code>Next.js</code> <code>React Native</code> <code>ONNX</code> <code>MediaPipe</code>
+      </p>
+      <p>
+        <a href="https://github.com/sujey2007/Rakshak">
+          <img src="https://img.shields.io/badge/View_Repository-0F172A?style=flat-square&logo=github&logoColor=white" alt="Rakshak Repo" />
+        </a>
+        <a href="https://sujey2007.github.io/Rakshak/architecture-3d.html">
+          <img src="https://img.shields.io/badge/3D_Architecture-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Rakshak 3D Architecture" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Technical Arsenal
+
+<details open>
+<summary><strong>💻 Languages</strong></summary>
+<br/>
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+</details>
+
+<details open>
+<summary><strong>📱 Frontend & Mobile</strong></summary>
+<br/>
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+</details>
+
+<details open>
+<summary><strong>⛓️ Backend, Cloud, AI & Web3</strong></summary>
+<br/>
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
+![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+</details>
+
+<details open>
+<summary><strong>🧰 Tools & Workflow</strong></summary>
+<br/>
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+</details>
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=sujey2007&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" alt="Sujey's GitHub Stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujey2007&layout=compact&theme=transparent&hide_border=true" alt="Sujey's Top Languages" />
+
+<img src="https://streak-stats.demolab.com?user=sujey2007&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak Stats" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sujey2007&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
+
 </div>
 
 ---
 
-### Connect
+## 🔗 Connect & Collaborate
 
-- **Portfolio:** [sujeydev.vercel.app](https://sujeydev.vercel.app/)
-- **LinkedIn:** [linkedin.com/in/sujey-hariprasad](https://www.linkedin.com/in/sujey-hariprasad/)
-- **Instagram:** [@iam.sujey07](https://www.instagram.com/iam.sujey07/)
-- **Email:** [sujeyhariprasad4@gmail.com](mailto:sujeyhariprasad4@gmail.com)
+<div align="center">
+
+| Platform | Link |
+| :--- | :--- |
+| 🌐 **Portfolio** | [sujeydev.vercel.app](https://sujeydev.vercel.app/) |
+| 💼 **LinkedIn** | [linkedin.com/in/sujey-hariprasad](https://www.linkedin.com/in/sujey-hariprasad/) |
+| 📸 **Instagram** | [@iam.sujey07](https://www.instagram.com/iam.sujey07/) |
+| ✉️ **Email** | [sujeyhariprasad4@gmail.com](mailto:sujeyhariprasad4@gmail.com) |
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:0ea5e9,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
+
+</div>
