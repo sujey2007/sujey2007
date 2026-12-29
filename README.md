@@ -20,7 +20,7 @@
 
 <!-- Quick Navigation -->
 [![About](https://img.shields.io/badge/About-1E293B?style=flat-square&logoColor=white)](#-about-me)
-[![Leadership](https://img.shields.io/badge/Leadership-1E293B?style=flat-square&logoColor=white)](#-leadership--milestones)
+[![Achievements](https://img.shields.io/badge/Achievements-1E293B?style=flat-square&logoColor=white)](#-achievements--recognition)
 [![Expertise](https://img.shields.io/badge/Expertise-1E293B?style=flat-square&logoColor=white)](#-core-expertise)
 [![Projects](https://img.shields.io/badge/Projects-1E293B?style=flat-square&logoColor=white)](#-featured-projects)
 [![Arsenal](https://img.shields.io/badge/Arsenal-1E293B?style=flat-square&logoColor=white)](#-technical-arsenal)
@@ -58,7 +58,13 @@ const sujey = {
 
 ---
 
-## 🏆 Leadership & Milestones
+## 🏅 Achievements & Recognition
+
+<div align="center">
+  <img src="./assets/achievements.svg" width="100%" alt="Achievements and Recognition" />
+</div>
+
+<br/>
 
 <table>
   <tr>
