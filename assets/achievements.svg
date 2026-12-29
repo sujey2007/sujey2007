@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" fill="none">
+  <defs>
+    <linearGradient id="c1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="bGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="bCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="bViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="bTeal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <!-- Card 1: Hackathon Winner -->
+  <g transform="translate(0, 8)">
+    <rect width="286" height="154" rx="14" fill="url(#c1)" stroke="#f59e0b" stroke-opacity="0.4" stroke-width="1.2"/>
+    <rect x="0" y="0" width="286" height="4" rx="2" fill="url(#bGold)"/>
+    <circle cx="42" cy="46" r="20" fill="#f59e0b" fill-opacity="0.16" stroke="#fbbf24" stroke-opacity="0.5"/>
+    <text x="42" y="53" text-anchor="middle" font-size="20">🏆</text>
+    <text x="74" y="42" fill="#fde68a" class="mono" font-size="11" font-weight="700">COMPETITIVE</text>
+    <text x="74" y="60" fill="#ffffff" class="sans" font-size="17" font-weight="700">Hackathon Winner</text>
+    <text x="22" y="96" fill="#cbd5e1" class="sans" font-size="12.5">Multi-time winner shipping end-to-end</text>
+    <text x="22" y="114" fill="#cbd5e1" class="sans" font-size="12.5">Full-Stack, AI &amp; Web3 prototypes.</text>
+    <text x="22" y="138" fill="#fbbf24" class="mono" font-size="11" font-weight="600">VERIFIED BUILDER</text>
+  </g>
+
+  <!-- Card 2: GDG Organizer -->
+  <g transform="translate(304, 8)">
+    <rect width="286" height="154" rx="14" fill="url(#c1)" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.2"/>
+    <rect x="0" y="0" width="286" height="4" rx="2" fill="url(#bCyan)"/>
+    <circle cx="42" cy="46" r="20" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="42" y="53" text-anchor="middle" font-size="20">🌐</text>
+    <text x="74" y="42" fill="#7dd3fc" class="mono" font-size="11" font-weight="700">GOOGLE DEVELOPERS</text>
+    <text x="74" y="60" fill="#ffffff" class="sans" font-size="17" font-weight="700">GDG Organizer</text>
+    <text x="22" y="96" fill="#cbd5e1" class="sans" font-size="12.5">Leading workshops, tech talks &amp;</text>
+    <text x="22" y="114" fill="#cbd5e1" class="sans" font-size="12.5">campus developer mentorship at CIT.</text>
+    <text x="22" y="138" fill="#38bdf8" class="mono" font-size="11" font-weight="600">COMMUNITY LEADER</text>
+  </g>
+
+  <!-- Card 3: HackHive Founder -->
+  <g transform="translate(608, 8)">
+    <rect width="286" height="154" rx="14" fill="url(#c1)" stroke="#818cf8" stroke-opacity="0.4" stroke-width="1.2"/>
+    <rect x="0" y="0" width="286" height="4" rx="2" fill="url(#bViolet)"/>
+    <circle cx="42" cy="46" r="20" fill="#6366f1" fill-opacity="0.18" stroke="#818cf8" stroke-opacity="0.5"/>
+    <text x="42" y="53" text-anchor="middle" font-size="20">🚀</text>
+    <text x="74" y="42" fill="#c7d2fe" class="mono" font-size="11" font-weight="700">FOUNDER</text>
+    <text x="74" y="60" fill="#ffffff" class="sans" font-size="17" font-weight="700">HackHive Collective</text>
+    <text x="22" y="96" fill="#cbd5e1" class="sans" font-size="12.5">Founded a builder community driving</text>
+    <text x="22" y="114" fill="#cbd5e1" class="sans" font-size="12.5">hackathons &amp; rapid product sprints.</text>
+    <text x="22" y="138" fill="#a78bfa" class="mono" font-size="11" font-weight="600">COMMUNITY FOUNDER</text>
+  </g>
+
+  <!-- Card 4: SWoC Contributor -->
+  <g transform="translate(912, 8)">
+    <rect width="286" height="154" rx="14" fill="url(#c1)" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="1.2"/>
+    <rect x="0" y="0" width="286" height="4" rx="2" fill="url(#bTeal)"/>
+    <circle cx="42" cy="46" r="20" fill="#14b8a6" fill-opacity="0.16" stroke="#22d3ee" stroke-opacity="0.5"/>
+    <text x="42" y="53" text-anchor="middle" font-size="20">❄️</text>
+    <text x="74" y="42" fill="#99f6e4" class="mono" font-size="11" font-weight="700">OPEN SOURCE</text>
+    <text x="74" y="60" fill="#ffffff" class="sans" font-size="17" font-weight="700">SWoC Contributor</text>
+    <text x="22" y="96" fill="#cbd5e1" class="sans" font-size="12.5">Active contributor shipping PRs &amp;</text>
+    <text x="22" y="114" fill="#cbd5e1" class="sans" font-size="12.5">features in Social Winter of Code.</text>
+    <text x="22" y="138" fill="#2dd4bf" class="mono" font-size="11" font-weight="600">ACTIVE CONTRIBUTOR</text>
+  </g>
+</svg>
