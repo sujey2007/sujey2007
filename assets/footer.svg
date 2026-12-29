@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" fill="none">
+  <defs>
+    <linearGradient id="fGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#0ea5e9" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="fGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.28"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect width="1200" height="100" rx="12" ry="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footerClip)">
+    <path d="M0,45 C240,10 480,85 740,40 C940,5 1080,65 1200,35 L1200,100 L0,100 Z" fill="url(#fGrad2)"/>
+    <path d="M0,65 C280,30 520,95 820,50 C1000,25 1120,75 1200,55 L1200,100 L0,100 Z" fill="url(#fGrad1)"/>
+  </g>
+</svg>

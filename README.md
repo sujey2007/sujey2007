@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0ea5e9,100:6366f1&height=210&section=header&text=Sujey%20Hariprasad&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Creative%20Developer%20%7C%20Full-Stack%20%26%20Blockchain%20Engineer&descAlignY=60&descSize=18" width="100%" alt="Sujey Hariprasad Banner" />
+<img src="./assets/header.svg" width="100%" alt="Sujey Hariprasad Banner" />
 
 <!-- Animated Typing Tagline -->
 <a href="https://sujeydev.vercel.app/">
@@ -277,6 +277,6 @@ const sujey = {
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:0ea5e9,100:0f172a&height=100&section=footer" width="100%" alt="Footer Wave" />
+<img src="./assets/footer.svg" width="100%" alt="Footer Wave" />
 
 </div>
